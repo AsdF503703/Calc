@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href={{ url_for("static", filename="styles.css") }} />
+    
+</head>
+<body>
+<header>
+</header>
+<main>
+<div class="main_container">
+<form method="POST">
+
+    <table border=3>
+    <tr>
+        <td colspan=2>Калькулятор опыта minecraft</td>
+    </tr>
+    <tr>
+        <td><input type="number" placeholder="текущий уровень" name="result" required color:white></td>
+	<td><input type="number" placeholder="terget lvl" name="target_lvl" required></td>
+        <td><input type="submit" value="Отправить запрос" class="button"></td>
+    </tr>
+    </table>
+    <table border=3>
+    <tr>
+    <td>Текущий уровень</td>
+    <td>{{result}}</td>
+    </tr>
+    <tr>
+	    <td>target lvl</td>
+	    <td>{{target_lvl}}</td>
+    </tr>
+    <tr>
+	    <td>xp remaining</td>
+	    <td>{{target_lvl-result}}</td>
+    </tr>
+</table>
+</form>
+</div>
+</main>
+<footer>
+</footer>
+</body>
+</html>

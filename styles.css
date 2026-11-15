@@ -1,0 +1,45 @@
+@keyframes pulse {
+  0% {
+    transform: scale(1);      /* Исходный размер */
+  }
+  50% {
+    transform: scale(1.2);    /* Немного увеличился */
+  }
+  100% {
+    transform: scale(1);      /* Вернулся обратно */
+  }
+}
+body {
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSepmyaffStmrMQ7_QW_kR8W-QAPcHEMOiHTEzpBWSIZNa2cp6bwJ4VhlPv&s=10");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    color:white
+}
+table {
+margin:20px auto;
+background-color:green;
+border:10px groove white;
+}
+
+.button {	
+    color: white;
+    background-color: darkblue;
+}
+
+.button:hover {
+    animation: pulse 1s infinite;
+    color: black;
+    background-color: lightblue;
+}
+
+input {
+  border: 2px solid gray;
+  outline: none; /* Убираем стандартную обводку */
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus {
+  border-color: blue;
+  box-shadow: 0 0 5px rgba(0, 0, 255, 0.5);
+}
